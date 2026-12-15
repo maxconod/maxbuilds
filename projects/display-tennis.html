@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Display Tennis · Max Does Projects</title>
+  <meta name="description" content="A live tennis scoreboard for a big screen, controlled remotely from a phone.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html">max<span>does</span>projects</a>
+      <nav class="nav">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="project-head">
+      <a class="back" href="../index.html#projects">← All projects</a>
+      <h1>🎾 Display Tennis</h1>
+      <p class="lead">Show a live tennis score on a large display and control it remotely, so nobody has to stand next to the screen during a match.</p>
+      <a class="button" href="https://github.com/maxconod/display_tennis" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </div>
+    <article class="article">
+      <dl class="facts">
+        <div><dt>Status</dt><dd>In progress</dd></div>
+        <div><dt>Type</dt><dd>Personal project</dd></div>
+        <div><dt>Focus</dt><dd>Real-time web</dd></div>
+      </dl>
+
+      <h2>How it works</h2>
+<pre>┌──────────────────┐        ┌──────────────┐        ┌──────────────────┐
+│  Remote control  │ ─────► │    Server    │ ─────► │  Large display   │
+│ (phone / laptop) │ update │ (match state)│  push  │  (score board)   │
+└──────────────────┘        └──────────────┘        └──────────────────┘</pre>
+      <ul>
+        <li><strong>Remote control:</strong> score the match with point to player A or B, undo, new match and player names.</li>
+        <li><strong>Server:</strong> holds the match state, applies the tennis scoring rules and sends every change to the display.</li>
+        <li><strong>Display:</strong> a full-screen scoreboard with players, sets, games, points and server, updated instantly.</li>
+      </ul>
+
+      <h2>Roadmap</h2>
+      <ol>
+        <li>Scoring logic: points, deuce and advantage, games, sets, tie-break, server rotation, all tested</li>
+        <li>Scoreboard view that's readable from a distance</li>
+        <li>Server holding the match state</li>
+        <li>Remote control interface</li>
+        <li>Real-time push to the display</li>
+        <li>Deployment on the target screen</li>
+      </ol>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Max</span>
+      <span>maxdoesprojects.com</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

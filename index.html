@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Max Does Projects</title>
+  <meta name="description" content="Projects by Max: tennis tech, hardware, distributed systems and more.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">max<span>does</span>projects</a>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Hi, I'm Max.<br>I <em>build things</em> to see how they work.</h1>
+      <p>Computer science student at the University of Basel. I like projects that leave the screen: tennis scoreboards, ball trackers, little hardware gadgets and peer-to-peer apps.</p>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="grid">
+        <a class="card" href="projects/display-tennis.html">
+          <div class="emoji">🎾</div>
+          <span class="status wip">In progress</span>
+          <h3>Display Tennis</h3>
+          <p>A live tennis scoreboard for a big screen, scored remotely from a phone so nobody has to stand next to the display.</p>
+          <ul class="tags"><li>real-time</li><li>web</li><li>scoring logic</li></ul>
+        </a>
+
+        <a class="card" href="projects/speedtracker.html">
+          <div class="emoji">⚡</div>
+          <span class="status wip">In progress</span>
+          <h3>SpeedTracker</h3>
+          <p>Computer vision that detects the tennis ball in match video and measures how fast it travels during a point.</p>
+          <ul class="tags"><li>python</li><li>yolo</li><li>computer vision</li></ul>
+        </a>
+
+        <a class="card" href="projects/ca-deck.html">
+          <div class="emoji">🎛️</div>
+          <span class="status">Course project</span>
+          <h3>CA-Deck</h3>
+          <p>A homemade Stream Deck: Arduino-driven buttons with their own little screens, plus a Python desktop app to configure them.</p>
+          <ul class="tags"><li>arduino</li><li>c++</li><li>python</li></ul>
+        </a>
+
+        <a class="card" href="projects/lokens.html">
+          <div class="emoji">🪙</div>
+          <span class="status">Course project</span>
+          <h3>Lokens</h3>
+          <p>A decentralized local currency inside tinySSB, an offline-first Android app that syncs over Bluetooth with no internet needed.</p>
+          <ul class="tags"><li>android</li><li>p2p</li><li>distributed</li></ul>
+        </a>
+
+        <a class="card" href="projects/jabref.html">
+          <div class="emoji">📚</div>
+          <span class="status">Course project</span>
+          <h3>JabRef contribution</h3>
+          <p>Software engineering work on JabRef, a large open-source Java reference manager: reading a real codebase and shipping changes to it.</p>
+          <ul class="tags"><li>java</li><li>open source</li><li>gradle</li></ul>
+        </a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About</h2>
+      <div class="about">
+        <div>
+          <p>I'm Max. I study computer science and spend most of my free time building things: some for tennis, some for class, some just because I wanted to know if I could.</p>
+          <p>This site collects them all in one place. Each project page explains what it does, how it's built and where it stands.</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://github.com/maxconod" target="_blank" rel="noopener">GitHub <span>↗</span></a></li>
+          <!-- Add your public contact address here, e.g.:
+          <li><a href="mailto:hello@maxdoesprojects.com">Email <span>↗</span></a></li> -->
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Max</span>
+      <span>maxdoesprojects.com</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

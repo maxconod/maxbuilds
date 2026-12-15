@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpeedTracker · Max Does Projects</title>
+  <meta name="description" content="Computer vision that measures tennis ball speed during a point.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html">max<span>does</span>projects</a>
+      <nav class="nav">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="project-head">
+      <a class="back" href="../index.html#projects">← All projects</a>
+      <h1>⚡ SpeedTracker</h1>
+      <p class="lead">A speed tracker that follows the tennis ball through a point and measures how fast every shot travels.</p>
+      <a class="button" href="https://github.com/maxconod/SpeedTracker" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </div>
+    <article class="article">
+      <dl class="facts">
+        <div><dt>Status</dt><dd>In progress</dd></div>
+        <div><dt>Language</dt><dd>Python</dd></div>
+        <div><dt>Model</dt><dd>YOLO</dd></div>
+      </dl>
+
+      <h2>How it works</h2>
+      <ol>
+        <li><strong>Detect:</strong> a YOLO model finds the ball in each video frame (<code>detect_ball.py</code>).</li>
+        <li><strong>Track:</strong> detections are linked across frames into the ball's path (<code>track_ball.py</code>).</li>
+        <li><strong>Measure:</strong> distance covered over time between frames gives the ball's speed.</li>
+      </ol>
+
+      <h2>Why</h2>
+      <p>Radar guns are expensive and broadcast-only. A camera and a model should be enough to know how hard you're really hitting it.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Max</span>
+      <span>maxdoesprojects.com</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

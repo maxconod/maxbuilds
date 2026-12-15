@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lokens · Max Does Projects</title>
+  <meta name="description" content="A decentralized local currency in the offline-first tinySSB Android app.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html">max<span>does</span>projects</a>
+      <nav class="nav">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="project-head">
+      <a class="back" href="../index.html#projects">← All projects</a>
+      <h1>🪙 Lokens</h1>
+      <p class="lead">A decentralized local cryptocurrency built into tinySSB, an offline-first Android app for the University of Basel course <em>Distributed Programming and Internet Architecture</em> (Spring 2025).</p>
+      <a class="button" href="https://github.com/maxconod/Lokens-Project" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </div>
+    <article class="article">
+      <dl class="facts">
+        <div><dt>Type</dt><dd>Course project</dd></div>
+        <div><dt>Platform</dt><dd>Android</dd></div>
+        <div><dt>Network</dt><dd>BLE · WebSocket</dd></div>
+      </dl>
+
+      <h2>The app</h2>
+      <p>tinySSB is a decentralized interface on top of replicated append-only logs. It includes chat with voice messages, Kanban boards and Lokens.</p>
+      <ul>
+        <li><strong>Offline-first:</strong> no internet needed. Two phones in the same room sync over Bluetooth Low Energy.</li>
+        <li><strong>Easy onboarding:</strong> user IDs from nearby devices are imported automatically.</li>
+        <li><strong>Tiny packets:</strong> every log entry is 120 bytes, small enough for narrowband radio such as LoRa.</li>
+      </ul>
+
+      <h2>Lokens</h2>
+      <p>A local currency with no central server: transactions are entries in the replicated logs and spread from device to device as people meet.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Max</span>
+      <span>maxdoesprojects.com</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

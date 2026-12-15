@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CA-Deck · Max Does Projects</title>
+  <meta name="description" content="A homemade Stream Deck built with Arduino and Python.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html">max<span>does</span>projects</a>
+      <nav class="nav">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="project-head">
+      <a class="back" href="../index.html#projects">← All projects</a>
+      <h1>🎛️ CA-Deck</h1>
+      <p class="lead">A Computer Architecture course project: a Stream Deck-style macro pad with physical buttons, each with its own small screen, driven by an Arduino and configured from a desktop app.</p>
+      <a class="button" href="https://github.com/khadgadzhiev/ca-deck" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </div>
+    <article class="article">
+      <dl class="facts">
+        <div><dt>Type</dt><dd>Course project (team)</dd></div>
+        <div><dt>Hardware</dt><dd>Arduino + ST7735</dd></div>
+        <div><dt>Software</dt><dd>C++ · Python</dd></div>
+      </dl>
+
+      <h2>Hardware</h2>
+      <ul>
+        <li>Several ST7735 SPI displays share the clock, data and DC lines, and each one gets its own chip-select pin.</li>
+        <li>Each button is wired to 5V and to a unique digital pin with a pull-down resistor.</li>
+      </ul>
+
+      <h2>Software</h2>
+      <ul>
+        <li><strong>Backend:</strong> Arduino firmware using the Adafruit ST7735 library draws the icons and reads the buttons.</li>
+        <li><strong>Frontend:</strong> a Python desktop app talks to the board over serial (<code>pyserial</code>) to set icons and actions.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Max</span>
+      <span>maxdoesprojects.com</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
